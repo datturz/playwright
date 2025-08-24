@@ -1,0 +1,53 @@
+{
+  "name": "mile-v3-playwright-tests",
+  "version": "1.0.0",
+  "description": "🎭 Playwright UI Automation Testing Framework for MileApp - QA Post-Development Validation",
+  "main": "index.js",
+  "scripts": {
+    "install:browsers": "playwright install",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:headed": "playwright test --headed",
+    "test:plugin": "playwright test tests/plugin-list",
+    "test:auth": "playwright test tests/auth",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "test:critical": "playwright test --grep @critical",
+    "test:dev": "cross-env ENV=development playwright test",
+    "test:staging": "cross-env ENV=staging playwright test",
+    "test:prod": "cross-env ENV=production playwright test",
+    "report": "playwright show-report",
+    "report:allure": "allure serve reports/allure-results",
+    "codegen": "playwright codegen",
+    "clickup:report": "node scripts/clickup-reporter.js",
+    "update-snapshots": "playwright test --update-snapshots",
+    "generate:test": "node scripts/generate-test.js",
+    "gen:test": "node scripts/generate-test.js"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "automation",
+    "e2e",
+    "mileapp",
+    "qa"
+  ],
+  "author": "MileApp QA Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^20.0.0",
+    "allure-playwright": "^2.15.0",
+    "cross-env": "^7.0.3",
+    "form-data": "^4.0.4",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.4.0",
+    "fs-extra": "^11.2.0",
+    "moment": "^2.29.4",
+    "winston": "^3.11.0"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "cookies": [
+    {
+      "name": "_gcl_au",
+      "value": "1.1.1559388843.1754801548",
+      "domain": "localhost",
+      "path": "/",
+      "expires": 1762577547,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.1499200465.1754801548",
+      "domain": "localhost",
+      "path": "/",
+      "expires": 1789361547.868372,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_2T5L77NEV5",
+      "value": "GS2.1.s1754801547$o1$g1$t1754801547$j60$l0$h0",
+      "domain": "localhost",
+      "path": "/",
+      "expires": 1789361547.884053,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "test_cookie",
+      "value": "CheckForPermission",
+      "domain": ".doubleclick.net",
+      "path": "/",
+      "expires": 1754802447.959252,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "mp_24fd16a3a44171d35e89521f38225624_mixpanel",
+      "value": "%7B%22distinct_id%22%3A%22%24device%3A76b45408-3057-4e5b-a624-f31635d178ab%22%2C%22%24device_id%22%3A%2276b45408-3057-4e5b-a624-f31635d178ab%22%2C%22%24initial_referrer%22%3A%22%24direct%22%2C%22%24initial_referring_domain%22%3A%22%24direct%22%2C%22__mps%22%3A%7B%7D%2C%22__mpso%22%3A%7B%22%24initial_referrer%22%3A%22%24direct%22%2C%22%24initial_referring_domain%22%3A%22%24direct%22%7D%2C%22__mpus%22%3A%7B%7D%2C%22__mpa%22%3A%7B%7D%2C%22__mpu%22%3A%7B%7D%2C%22__mpr%22%3A%5B%5D%2C%22__mpap%22%3A%5B%5D%7D",
+      "domain": "localhost",
+      "path": "/",
+      "expires": 1786337548,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "http://localhost:8080",
+      "localStorage": [
+        {
+          "name": "_gcl_ls",
+          "value": "{\"schema\":\"gcl\",\"version\":1,\"gcl_ctr\":{\"value\":{\"value\":0,\"creationTimeMs\":1754801547834},\"expires\":1762577547834}}"
+        },
+        {
+          "name": "vuex",
+          "value": "{\"routeVehicle\":{\"uncheckedVhc\":[]},\"routeConfiguration\":{\"configurationList\":[{\"id\":\"1\",\"name\":\"Configuration 1\",\"capacityConstraint\":[{\"name\":\"weight\",\"denominator\":\"Kg\"}],\"defaultVisitTime\":15,\"autoSpeed\":false,\"defaultSpeed\":25,\"multitrip\":false,\"returnToHub\":false,\"useAllVehicle\":false,\"clustering\":\"none\"}],\"currentConfiguration\":{\"id\":\"1\",\"name\":\"Configuration 1\",\"capacityConstraint\":[{\"name\":\"weight\",\"denominator\":\"Kg\"}],\"defaultVisitTime\":15,\"autoSpeed\":false,\"defaultSpeed\":25,\"multitrip\":false,\"returnToHub\":false,\"useAllVehicle\":false,\"clustering\":\"none\"}},\"routeVisit\":{\"checkedDtVisit\":[],\"visitList\":[],\"objFlow\":{},\"filterVisitPersist\":{}},\"hub\":{\"currentLocations\":{},\"hubList\":[{\"_id\":1,\"name\":\"Hub 1\",\"address\":\"Jalan Merpati\",\"coordinate\":\"0,1\",\"vehicle\":3,\"licenseType\":\"Free\"}]},\"routeResult\":{\"listResult\":[]},\"authentication\":{\"user\":{}},\"user\":{\"permissionList\":[]},\"onboarding\":{\"boardingData\":[{\"label\":\"Create Hub\",\"value\":\"1\",\"link\":\"/setting/hub\",\"child\":null,\"isComplete\":false},{\"label\":\"Create Task\",\"value\":\"2\",\"link\":\"/tasks/task\",\"child\":null,\"isComplete\":false},{\"label\":\"Assign Task\",\"value\":null,\"link\":null,\"child\":[{\"label\":\"Assign Task\",\"btn\":\"Assign Task\",\"value\":\"3\",\"link\":\"/tasks/task\"},{\"label\":\"Download Field Worker App\",\"btn\":\"Download Here\",\"value\":\"4\",\"link\":\"#downloadApp\"}],\"isComplete\":false},{\"label\":\"Optimize\",\"value\":null,\"link\":null,\"child\":[{\"label\":\"You need to input visit before optimize\",\"btn\":\"Visit\",\"value\":\"5\",\"link\":\"/route/visit\"},{\"label\":\"You need to input vehicle before optimize\",\"btn\":\"Vehicle\",\"value\":\"6\",\"link\":\"/route/configuration\"}],\"isComplete\":false},{\"label\":\"Create New Flow\",\"value\":\"7\",\"link\":\"/setting/flow\",\"child\":null,\"isComplete\":false},{\"label\":\"Invite User\",\"value\":\"8\",\"link\":\"/setting/user\",\"child\":null,\"isComplete\":false}],\"completedBoarding\":[]},\"license\":{\"my_license\":{}},\"navigation\":{\"historyPath\":{\"from\":\"\",\"to\":\"\"},\"urlPlugin\":[]},\"task\":{\"redirectSelectedTaskId\":null}}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "users": {
+    "admin": {
+      "email": "admin@mileapp.com",
+      "password": "AdminPass123!"
+    },
+    "user": {
+      "email": "qa@mileapp.com", 
+      "password": "TestPass123!"
+    },
+    "viewer": {
+      "email": "viewer@mileapp.com",
+      "password": "ViewerPass123!"
+    }
+  },
+  "localization": {
+    "languages": ["en", "id", "ja", "th", "vi", "zh"],
+    "defaultLanguage": "en",
+    "translations": {
+      "en": {
+        "pluginList": "Plugin List",
+        "addPlugin": "Add Plugin",
+        "edit": "Edit",
+        "delete": "Delete",
+        "search": "Search",
+        "name": "Name",
+        "description": "Description",
+        "status": "Status",
+        "version": "Version"
+      },
+      "id": {
+        "pluginList": "Daftar Plugin",
+        "addPlugin": "Tambah Plugin",
+        "edit": "Ubah",
+        "delete": "Hapus",
+        "search": "Cari",
+        "name": "Nama",
+        "description": "Deskripsi",
+        "status": "Status",
+        "version": "Versi"
+      }
+    }
+  },
+  "testData": {
+    "plugins": {
+      "validPlugin": {
+        "name": "Test Plugin Valid",
+        "description": "Plugin for testing purposes",
+        "version": "1.0.0",
+        "status": "active",
+        "category": "utility"
+      },
+      "invalidPlugin": {
+        "name": "",
+        "description": "Invalid plugin with empty name",
+        "version": "invalid-version",
+        "status": "unknown"
+      }
+    },
+    "searchTerms": [
+      "TestPlugin",
+      "Automation",
+      "QA",
+      "Sample",
+      "Demo"
+    ]
+  },
+  "performance": {
+    "pageLoadTime": 10000,
+    "apiResponseTime": 5000,
+    "elementLoadTime": 3000,
+    "searchResponseTime": 2000,
+    "uploadTimeout": 30000
+  },
+  "config": {
+    "screenshot": {
+      "enabled": true,
+      "fullPage": true,
+      "quality": 90,
+      "path": "./screenshots"
+    },
+    "retry": {
+      "maxRetries": 3,
+      "retryDelay": 1000
+    },
+    "timeout": {
+      "default": 30000,
+      "navigation": 60000,
+      "api": 10000
+    }
+  },
+  "selectors": {
+    "common": {
+      "loadingSpinner": "[data-testid='loading-spinner'], .spinner, .loading",
+      "errorMessage": "[data-testid='error-message'], .alert-danger, .error",
+      "successMessage": "[data-testid='success-message'], .alert-success, .success",
+      "confirmButton": "button:has-text('Confirm'), button:has-text('Ya'), button:has-text('OK')",
+      "cancelButton": "button:has-text('Cancel'), button:has-text('Batal'), button:has-text('No')"
+    },
+    "login": {
+      "emailInput": "input[name='email'], input[type='email'], #email",
+      "passwordInput": "input[name='password'], input[type='password'], #password",
+      "loginButton": "button[type='submit'], button:has-text('Login'), button:has-text('Masuk')",
+      "forgotPasswordLink": "a:has-text('Forgot'), a:has-text('Lupa')"
+    },
+    "pluginList": {
+      "pageTitle": "h1, h2, .page-title, [data-testid='page-title']",
+      "addButton": "button:has-text('Add'), button:has-text('Tambah'), [data-testid='add-plugin']",
+      "searchInput": "input[placeholder*='Search'], input[placeholder*='Cari'], [data-testid='search']",
+      "table": "table, [data-testid='plugin-table']",
+      "editButton": "button:has-text('Edit'), [data-testid='edit-plugin']",
+      "deleteButton": "button:has-text('Delete'), button:has-text('Hapus'), [data-testid='delete-plugin']"
+    }
+  },
+  "apiEndpoints": {
+    "auth": {
+      "login": "/api/auth/login",
+      "logout": "/api/auth/logout",
+      "profile": "/api/auth/profile"
+    },
+    "plugins": {
+      "list": "/api/plugins",
+      "create": "/api/plugins",
+      "update": "/api/plugins/{id}",
+      "delete": "/api/plugins/{id}",
+      "search": "/api/plugins/search"
+    }
+  },
+  "testScenarios": {
+    "pluginList": [
+      {
+        "id": "PLG-001",
+        "name": "Verify Plugin List Page Elements",
+        "description": "Verify all page elements are displayed correctly",
+        "priority": "critical",
+        "tags": ["smoke", "critical"]
+      },
+      {
+        "id": "PLG-002", 
+        "name": "Add New Plugin Data",
+        "description": "Test adding new plugin with complete data",
+        "priority": "high",
+        "tags": ["regression", "crud"]
+      },
+      {
+        "id": "PLG-003",
+        "name": "Edit Existing Plugin Data", 
+        "description": "Test editing existing plugin data",
+        "priority": "high",
+        "tags": ["regression", "crud"]
+      },
+      {
+        "id": "PLG-004",
+        "name": "Delete Plugin Data",
+        "description": "Test deleting existing plugin",
+        "priority": "high", 
+        "tags": ["regression", "crud"]
+      },
+      {
+        "id": "PLG-005",
+        "name": "Search Plugin Functionality",
+        "description": "Test search functionality",
+        "priority": "medium",
+        "tags": ["smoke", "search"]
+      }
+    ]
+  },
+  "environments": {
+    "development": {
+      "baseUrl": "http://localhost:8080",
+      "apiUrl": "http://localhost:8000",
+      "database": "mileapp_dev"
+    },
+    "staging": {
+      "baseUrl": "https://staging.mileapp.com",
+      "apiUrl": "https://api-staging.mileapp.com",
+      "database": "mileapp_staging"
+    },
+    "production": {
+      "baseUrl": "https://app.mileapp.com",
+      "apiUrl": "https://api.mileapp.com",
+      "database": "mileapp_prod"
+    }
+  }
+}
